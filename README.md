@@ -117,6 +117,8 @@ Using HTML, CSS, and JavaScript, I built a city selector that dynamically update
 - External Weather Data Integration
 ⚙️ Technical Details
 The application uses JavaScript to respond when a visitor selects a city from the dropdown menu. The selected city determines the weather information displayed on the page. The forecast chart presents temperature information visually, making it easier to understand changes across different forecast periods.
+
+![Flow Chart](weather-flow.png)
 ---
 
 ## 4. 🖼️Image Detector

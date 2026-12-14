@@ -47,7 +47,7 @@ Designed and developed an interactive trivia application focused on Jamaican his
 
 Try it: [Jamaica Trivia Questions](https://hayeomardev.github.io/Jamaicatrivia/)
 
-**Technologies Used:** HTML, CSS, JavaScript, jQuery, Google Fonts
+**🧰Technologies Used:** HTML, CSS, JavaScript, jQuery, Google Fonts
 
 Using HTML, CSS, JavaScript, and jQuery, I implemented interactive accordion-style functionality with slide animations and dynamic styling to provide visual feedback when users interact with questions. The project also features a centered layout, a dark background, high-contrast green and gold question cards, hover effects, and Google Fonts typography.
 
@@ -76,7 +76,7 @@ Designed and developed a multi-page informational website featuring navigation a
 
 Try it: [Multi-Page Website](https://hayeomardev.github.io/webdemo/examples.htm)
 
-**Technologies Used:** HTML, CSS and JavaScript 
+**🧰Technologies Used:** HTML, CSS and JavaScript 
 
 Using HTML, CSS and javascript I structured a multi-page web experience with a persistent navigation bar containing buttons for Home, About, and Examples. This allows visitors to move between pages while maintaining a consistent interface. The project also features a soft light-blue background, clear heading hierarchy, readable content explaining Chicago's humid continental climate, and an embedded city skyline photograph.
 
@@ -88,7 +88,9 @@ Using HTML, CSS and javascript I structured a multi-page web experience with a p
 - Media and Image Integration
 - Responsive-Centered Layout
 - User Interface Consistency
+⚙️ Technical Details
 
+The website separates its content into individual HTML pages. JavaScript is used to create and manage the navigation menu, while CSS provides consistent styling and layout across the pages.
 ---
 
 ## 3. Weather Application
@@ -99,7 +101,7 @@ Designed and developed an interactive weather application that allows users to s
 
 Try it: [Weather Application](https://hayeomardev.github.io/weatherapplication/)
 
-**Technologies Used:** HTML, CSS, JavaScript, Chart Visualization, National Weather Service Data/API Request
+**🧰Technologies Used:** HTML, CSS, JavaScript, Chart Visualization, National Weather Service Data/API Request
 
 Using HTML, CSS, and JavaScript, I built a city selector that dynamically updates the displayed city, temperature, and weather-condition summary. I used public api request that is provided by the national weather service. The interface also includes a color-coded Temperature Guide and a multi-period Temperature Forecast chart showing day and night intervals. The project includes attribution to the National Weather Service as stated earlier.
 
@@ -124,7 +126,7 @@ Created an interactive image-recognition experiment that lets the user make a dr
 
 Try it:[Image Detector](https://hayeomardev.github.io/imagedetector.github.io/)
 
-**Technologies Used:** Interactive Drawing Canvas, Image Classification / Recognition, Web Interface
+**🧰Technologies Used:** Interactive Drawing Canvas, Image Classification / Recognition, Web Interface
 
 The project combines an image insert area with a prediction display. After an image is submitted for recognition, the interface presents possible matches and their confidence scores. There is also a Retry button that provides a way to start another attempt. This experiment helped me explore how a visual input can be interpreted by an image-classification system and presented through a user interface.
 

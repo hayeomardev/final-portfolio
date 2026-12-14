@@ -63,6 +63,7 @@ Using HTML, CSS, JavaScript, and jQuery, I implemented interactive accordion-sty
 - User Interaction and Visual Feedback
 
 ⚙️ Technical Details
+
 The trivia questions are organized into interactive sections. When a user selects a question, JavaScript and jQuery control the display of its answer using slide animations. This allows users to explore the questions without having to navigate away from the page.
 
 ---

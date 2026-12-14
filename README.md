@@ -39,7 +39,7 @@ I built the website with separate HTML pages and a shared CSS stylesheet and Jav
 
 # 4 Course Assignments for fall 2026
 
-## 1. Jamaica Trivia Questions
+## 1. 🏆Jamaica Trivia Questions
 
 Designed and developed an interactive trivia application focused on Jamaican history, national milestones, and key historical figures. The application features expandable questions that reveal answers when clicked, creating a simple and engaging user experience.
 
@@ -68,7 +68,7 @@ The trivia questions are organized into interactive sections. When a user select
 
 ---
 
-## 2. Multi-Page Website
+## 2. 🖥️Multi-Page Website
 
 Designed and developed a multi-page informational website featuring navigation across Home, About, and Examples views. The Examples page highlights "Chicago Through the Seasons," presenting an overview of the city's climate alongside visual photography in a structured layout.
 
@@ -93,7 +93,7 @@ Using HTML, CSS and javascript I structured a multi-page web experience with a p
 The website separates its content into individual HTML pages. JavaScript is used to create and manage the navigation menu, while CSS provides consistent styling and layout across the pages.
 ---
 
-## 3. Weather Application
+## 3. 🌦️Weather Application
 
 Designed and developed an interactive weather application that allows users to select a city from a dropdown menu to view weather conditions, temperature details, a color-coded temperature guide, and a forecast bar chart, I used 3 cities which are Dallas, New York and Los Angeles.
 
@@ -118,7 +118,7 @@ Using HTML, CSS, and JavaScript, I built a city selector that dynamically update
 
 ---
 
-## 4. Image Detector
+## 4. 🖼️Image Detector
 
 Created an interactive image-recognition experiment that lets the user make a drawing on a digital canvas and receive possible classification results. The interface displays suggested labels with confidence percentages and includes a Retry button so the user can try another drawing.
 
@@ -138,7 +138,7 @@ The project combines an image insert area with a prediction display. After an im
 - User Interaction and Feedback
 - Testing and Iteration
 - html
-- css
+- CSS
   
 
 ---

@@ -1,13 +1,13 @@
-# final-portfolio
+# My Final Portfolio
 # Omar Haye
 ### Columbia College Chicago
 **Game & Interactive Media Design | Concentration: Software Programming**
 
-Welcome to my web development portfolio. This portfolio highlights my semester project and four additional assignments completed during the course. These projects gave me the opportunity to practice front-end development, build interactive experiences, work with data, and experiment with image recognition.
+Welcome to my web development portfolio. This portfolio highlights my semester project and four additional assignments completed during the course of the 2026 fall semester. These projects gave me the opportunity to practice front-end development, build interactive experiences, work with data, and experiment with image recognition which was really fun.
 
 ---
 
-# Semester Project
+# My Final Semester Project
 
 ## Climate Inequality: From a Warmer Country to a Colder Country
 
@@ -61,7 +61,7 @@ Using HTML, CSS, JavaScript, and jQuery, I implemented interactive accordion-sty
 - Accordion Functionality
 - Animation and Transition Effects
 - User Interaction and Visual Feedback
-- Third-Party Library Integration
+
 
 ---
 
@@ -73,17 +73,15 @@ Designed and developed a multi-page informational website featuring navigation a
 
 Try it: [Multi-Page Website](https://hayeomardev.github.io/webdemo/examples.htm)
 
-**Technologies Used:** HTML, CSS, Multi-Page Site Structure, Responsive Layout
+**Technologies Used:** HTML, CSS and JavaScript 
 
-Using semantic HTML and CSS, I structured a multi-page web experience with a persistent navigation bar containing buttons for Home, About, and Examples. This allows visitors to move between pages while maintaining a consistent interface. The project also features a soft light-blue background, clear heading hierarchy, readable content explaining Chicago's humid continental climate, and an embedded city skyline photograph.
+Using HTML, CSS and javascript I structured a multi-page web experience with a persistent navigation bar containing buttons for Home, About, and Examples. This allows visitors to move between pages while maintaining a consistent interface. The project also features a soft light-blue background, clear heading hierarchy, readable content explaining Chicago's humid continental climate, and an embedded city skyline photograph.
 
 **Key Skills Demonstrated:**
-- Front-End Web Development
-- Semantic HTML Structure
+- HTML Structure
 - CSS Styling and Layout Design
-- Multi-Page Site Architecture
+- Javascript
 - Navigation Bar and Button Styling
-- Typography and Content Hierarchy
 - Media and Image Integration
 - Responsive-Centered Layout
 - User Interface Consistency

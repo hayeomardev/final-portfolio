@@ -43,7 +43,7 @@ I built the website with separate HTML pages and a shared CSS stylesheet and Jav
 
 Designed and developed an interactive trivia application focused on Jamaican history, national milestones, and key historical figures. The application features expandable questions that reveal answers when clicked, creating a simple and engaging user experience.
 
-![Jamaica Trivia Questions Screenshot](images/jamaica-trivia.png)
+![Jamaica Trivia Questions Screenshot](jamaica-trivia.png)
 
 Try it: [Jamaica Trivia Questions](https://hayeomardev.github.io/Jamaicatrivia/)
 
@@ -69,7 +69,7 @@ Using HTML, CSS, JavaScript, and jQuery, I implemented interactive accordion-sty
 
 Designed and developed a multi-page informational website featuring navigation across Home, About, and Examples views. The Examples page highlights "Chicago Through the Seasons," presenting an overview of the city's climate alongside visual photography in a structured layout.
 
-![Multi-Page Website Screenshot](images/multi-page.png)
+![Multi-Page Website Screenshot](multi-page.png)
 
 Try it: [Multi-Page Website](https://hayeomardev.github.io/webdemo/examples.htm)
 
@@ -92,7 +92,7 @@ Using HTML, CSS and javascript I structured a multi-page web experience with a p
 
 Designed and developed an interactive weather application that allows users to select a city from a dropdown menu to view weather conditions, temperature details, a color-coded temperature guide, and a forecast bar chart.
 
-![Weather Application Screenshot](images/weather-application.png)
+![Weather Application Screenshot](weather-application.png)
 
 Try it: [Weather Application](https://hayeomardev.github.io/weatherapplication/)
 
@@ -117,7 +117,7 @@ Using HTML, CSS, and JavaScript, I built a city selector that dynamically update
 
 Created an interactive image-recognition experiment that lets the user make a drawing on a digital canvas and receive possible classification results. The interface displays suggested labels with confidence percentages and includes a Retry button so the user can try another drawing.
 
-![Image Detector Screenshot](images/image-detector.png)
+![Image Detector Screenshot](image-detector.png)
 
 Try it: [Add the published Image Detector link if available](ADD-IMAGE-DETECTOR-LINK)
 

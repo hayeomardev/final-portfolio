@@ -119,7 +119,7 @@ Created an interactive image-recognition experiment that lets the user make a dr
 
 ![Image Detector Screenshot](image-detector.png)
 
-Try it: (https://hayeomardev.github.io/imagedetector.github.io/)
+Try it:[Image Detector](https://hayeomardev.github.io/imagedetector.github.io/)
 
 **Technologies Used:** Interactive Drawing Canvas, Image Classification / Recognition, Web Interface
 

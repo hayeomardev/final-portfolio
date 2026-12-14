@@ -88,6 +88,7 @@ Using HTML, CSS and javascript I structured a multi-page web experience with a p
 - Media and Image Integration
 - Responsive-Centered Layout
 - User Interface Consistency
+
 ⚙️ Technical Details
 The website separates its content into individual HTML pages. JavaScript is used to create and manage the navigation menu, while CSS provides consistent styling and layout across the pages.
 ---
@@ -114,7 +115,8 @@ Using HTML, CSS, and JavaScript, I built a city selector that dynamically update
 - Data Visualization and Charting
 - Color-Coded Legend and UI Feedback
 - External Weather Data Integration
-
+⚙️ Technical Details
+The application uses JavaScript to respond when a visitor selects a city from the dropdown menu. The selected city determines the weather information displayed on the page. The forecast chart presents temperature information visually, making it easier to understand changes across different forecast periods.
 ---
 
 ## 4. 🖼️Image Detector

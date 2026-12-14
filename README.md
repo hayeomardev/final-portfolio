@@ -37,7 +37,7 @@ I built the website with separate HTML pages and a shared CSS stylesheet and Jav
 
 ---
 
-# Additional Course Assignments
+# 4 Course Assignments for fall 2026
 
 ## 1. Jamaica Trivia Questions
 
@@ -56,7 +56,7 @@ Using HTML, CSS, JavaScript, and jQuery, I implemented interactive accordion-sty
 - Semantic HTML Structure
 - CSS Styling and Layout Design
 - JavaScript DOM Manipulation
-- jQuery Event Handling
+- jQuery 
 - Interactive UI Development
 - Accordion Functionality
 - Animation and Transition Effects
@@ -90,7 +90,7 @@ Using HTML, CSS and javascript I structured a multi-page web experience with a p
 
 ## 3. Weather Application
 
-Designed and developed an interactive weather application that allows users to select a city from a dropdown menu to view weather conditions, temperature details, a color-coded temperature guide, and a forecast bar chart.
+Designed and developed an interactive weather application that allows users to select a city from a dropdown menu to view weather conditions, temperature details, a color-coded temperature guide, and a forecast bar chart, I used 3 cities which are Dallas, New York and Los Angeles.
 
 ![Weather Application Screenshot](weather-application.png)
 
@@ -98,7 +98,7 @@ Try it: [Weather Application](https://hayeomardev.github.io/weatherapplication/)
 
 **Technologies Used:** HTML, CSS, JavaScript, Chart Visualization, National Weather Service Data/API Request
 
-Using HTML, CSS, and JavaScript, I built a city selector that dynamically updates the displayed city, temperature, and weather-condition summary. The interface also includes a color-coded Temperature Guide and a multi-period Temperature Forecast chart showing day and night intervals. The project includes attribution to the National Weather Service.
+Using HTML, CSS, and JavaScript, I built a city selector that dynamically updates the displayed city, temperature, and weather-condition summary. I used public api request that is provided by the national weather service. The interface also includes a color-coded Temperature Guide and a multi-period Temperature Forecast chart showing day and night intervals. The project includes attribution to the National Weather Service as stated earlier.
 
 **Key Skills Demonstrated:**
 - Front-End Web Development
@@ -123,7 +123,7 @@ Try it: [Add the published Image Detector link if available](ADD-IMAGE-DETECTOR-
 
 **Technologies Used:** Interactive Drawing Canvas, Image Classification / Recognition, Web Interface
 
-The project combines a drawing area with a prediction display. After a drawing is submitted for recognition, the interface presents possible matches and their confidence scores. In the example screenshot, the detector suggests "syringe" and "animal_migration" with confidence percentages. The Retry button provides a way to start another attempt. This experiment helped me explore how a visual input can be interpreted by an image-classification system and presented through a user interface.
+The project combines an image insert area with a prediction display. After an image is submitted for recognition, the interface presents possible matches and their confidence scores. There is also a Retry button that provides a way to start another attempt. This experiment helped me explore how a visual input can be interpreted by an image-classification system and presented through a user interface.
 
 **Key Skills Demonstrated:**
 - Interactive Canvas-Based Input
@@ -132,12 +132,15 @@ The project combines a drawing area with a prediction display. After a drawing i
 - User Interface Design
 - User Interaction and Feedback
 - Testing and Iteration
+- html
+- css
+  
 
 ---
 
 # About This Portfolio
 
-These projects represent my work and learning throughout the course. I explored different ways to use HTML, CSS, and JavaScript to create websites and interactive applications. Each assignment presented a different challenge, from organizing information across multiple pages to responding to user input and displaying dynamic results.
+These projects represent my work and learning throughout the course. I explored different ways to use HTML, CSS, and JavaScript to create websites and interactive applications. I also learned java, however I do need to improve my skills on java because it is a lot more difficult for me than javascript, css and html. Each assignment presented a different challenge, from organizing information across multiple pages to responding to user input and displaying dynamic results.
 
 My goal is to continue improving my programming and problem-solving skills while developing useful, accessible, and engaging digital experiences.
 '''

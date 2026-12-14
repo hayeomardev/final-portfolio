@@ -15,7 +15,7 @@ Designed and developed a multi-page informational website exploring climate ineq
 
 The idea came from my own experience moving from Jamaica to Chicago. I wanted the website to show that climate is about more than temperature: it can affect how people live, travel, exercise, and prepare for their surroundings, and not everyone has the same resources to adapt.
 
-![Climate Inequality Website Screenshot](images/climate-inequality.png)
+![Climate Inequality Website Screenshot](climate-inequality.png)
 
 Try it: [Climate Inequality Website](ADD-YOUR-PUBLISHED-WEBSITE-LINK)
 

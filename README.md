@@ -89,9 +89,8 @@ Using HTML, CSS and javascript I structured a multi-page web experience with a p
 - Responsive-Centered Layout
 - User Interface Consistency
 
-⚙️ Technical Details
-
- The website separates its content into individual HTML pages. JavaScript is used to create and manage the navigation menu, while CSS provides consistent styling and layout across the pages.
+⚙️ Technical Details: 
+The website separates its content into individual HTML pages. JavaScript is used to create and manage the navigation menu, while CSS provides consistent styling and layout across the pages.
 ---
 
 ## 3. 🌦️Weather Application
